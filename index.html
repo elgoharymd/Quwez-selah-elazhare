@@ -3,70 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>إختبارات سلاح الازهري</title>
-<meta name="description" content="الأزهري سلاح - منصة اختبارات الثانوية الأزهرية. اختبارات إلكترونية تفاعلية لجميع المواد العلمية والأدبية، نتائج فورية وتحليلات مفصلة. سجل الآن وابدأ رحلة التميز الأكاديمي!
-**الكلمات المفتاحية:**
-- اختبارات الثانوية الأزهرية
-- منصة الأزهري سلاح
-- اختبارات إلكترونية أزهرية
-- مواد علمية وأدبية أزهرية
-- نتائج فورية أزهرية
-- تحليلات مفصلة أزهرية
-- تعليم أزهري إلكتروني
-**وصف موسع:**
-الأزهري سلاح هي منصة تعليمية شاملة لطلاب الثانوية الأزهرية بقسميها العلمي والأدبي، نقدم اختبارات إلكترونية تفاعلية ومحدثة باستمرار لجميع المواد الدراسية">
-<meta property="og:title" content="اختبارات سلاح الأزهري">
-<metaproperty="og:image"content="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhdyuIMWOk4qbKO_qCaKOHo859JMs3To_OJjpQ8u5fU0ULewA-AdNp7Izuv9PUOIOTGTUsNM6DTVVbRWKe2OEDTBcHnxOnOrCylsq_V3YhUFPqTkPJ7XOuzWzbCXKW-UnoLEwqsE8XjaHiWPZu2dC_pESia4uQOATzelupKDAUbuO1_jH2003wsgUO0PPiO/s1080/Selah%20Elazhary%20Transperant%20logo.png">
-<meta property="og:url" content="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhdyuIMWOk4qbKO_qCaKOHo859JMs3To_OJjpQ8u5fU0ULewA-AdNp7Izuv9PUOIOTGTUsNM6DTVVbRWKe2OEDTBcHnxOnOrCylsq_V3YhUFPqTkPJ7XOuzWzbCXKW-UnoLEwqsE8XjaHiWPZu2dC_pESia4uQOATzelupKDAUbuO1_jH2003wsgUO0PPiO/s1080/Selah%20Elazhary%20Transperant%20logo.png">
+    <title>إختبارات سلاح الأزهري - نظام الاختبارات الإلكترونية</title>
     <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
-        /* شاشة البداية (Splash Screen) */
-        .splash-screen {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: linear-gradient(135deg, #1a5f23, #13461b);
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            z-index: 9999;
-            transition: opacity 0.5s ease;
-        }
-        
-        .splash-logo {
-            font-size: 2.5rem;
-            color: white;
-            margin-bottom: 1rem;
-            display: flex;
-            align-items: center;
-            gap: 15px;
-        }
-        
-        .splash-logo i {
-            font-size: 3rem;
-        }
-        
-        .splash-loader {
-            width: 50px;
-            height: 50px;
-            border: 5px solid rgba(255, 255, 255, 0.3);
-            border-radius: 50%;
-            border-top-color: white;
-            animation: spin 1s ease-in-out infinite;
-            margin-top: 2rem;
-        }
-        
-        .splash-version {
-            position: absolute;
-            bottom: 20px;
-            color: rgba(255, 255, 255, 0.7);
-            font-size: 0.9rem;
-        }
-        
         :root {
             --primary-color: #4361ee;
             --secondary-color: #3f37c9;
@@ -811,7 +751,7 @@
             margin-bottom: 10px;
         }
         
-        /* قائمة الأسئلة */
+        /* قائمة الإختبارات */
         .questions-list {
             margin-top: 20px;
         }
@@ -913,7 +853,7 @@
             background-color: #2980b9;
         }
         
-        /* خيارات الأسئلة */
+        /* خيارات الإختبارات */
         .options-list {
             margin: 10px 0;
             padding-right: 10px;
@@ -932,7 +872,7 @@
             border-left: 3px solid var(--admin-success);
         }
         
-        /* تصفية الأسئلة */
+        /* تصفية الإختبارات */
         .admin-filters {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
@@ -1323,7 +1263,7 @@
             margin-bottom: 10px;
         }
         
-        /* رسالة عدم وجود أسئلة */
+        /* رسالة عدم وجود إختبارات */
         .no-questions {
             text-align: center;
             padding: 30px;
@@ -1437,91 +1377,6 @@
         }
         
         .login-error {
-            color: var(--incorrect-color);
-            margin-top: 10px;
-            font-size: 14px;
-            display: none;
-        }
-        
-        /* نافذة استعادة كلمة المرور */
-        .reset-modal {
-            display: none;
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background-color: rgba(0, 0, 0, 0.5);
-            z-index: 1100;
-            justify-content: center;
-            align-items: center;
-            backdrop-filter: blur(3px);
-        }
-        
-        .reset-box {
-            background-color: white;
-            padding: 30px;
-            border-radius: 10px;
-            width: 90%;
-            max-width: 400px;
-            text-align: center;
-            animation: fadeIn 0.3s ease;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
-        }
-        
-        .reset-box h3 {
-            margin-bottom: 20px;
-            color: var(--login-primary);
-            font-size: 22px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 10px;
-        }
-        
-        .reset-box .form-control {
-            width: 100%;
-            padding: 12px;
-            margin-bottom: 15px;
-            border: 1px solid #ddd;
-            border-radius: 6px;
-            font-size: 16px;
-        }
-        
-        .reset-btn {
-            width: 100%;
-            padding: 12px;
-            background-color: var(--login-primary);
-            color: white;
-            border: none;
-            border-radius: 6px;
-            font-size: 16px;
-            font-weight: bold;
-            cursor: pointer;
-            transition: all 0.3s ease;
-            margin-top: 10px;
-        }
-        
-        .reset-btn:hover {
-            background-color: var(--login-secondary);
-        }
-        
-        .reset-links {
-            margin-top: 20px;
-            font-size: 14px;
-        }
-        
-        .reset-links a {
-            color: var(--login-primary);
-            text-decoration: none;
-            transition: all 0.3s ease;
-        }
-        
-        .reset-links a:hover {
-            text-decoration: underline;
-        }
-        
-        .reset-error {
             color: var(--incorrect-color);
             margin-top: 10px;
             font-size: 14px;
@@ -1659,26 +1514,16 @@
     </style>
 </head>
 <body>
-    <!-- شاشة البداية (Splash Screen) -->
-    <div class="splash-screen" id="splash-screen">
-        <div class="splash-logo">
-            <i class="fas fa-graduation-cap"></i>
-            <span>سلاح الازهري</span>
-        </div>
-        <div class="splash-loader"></div>
-        <div class="splash-version">الإصدار 1.0.0</div>
-    </div>
-
     <div class="container">
         <header>
             <div class="logo-container" id="logo-container">
                 <i class="fas fa-graduation-cap logo-icon"></i>
-                <div class="logo">إختبارات سلاح الازهري</div>
+                <div class="logo">إختبارات سلاح الأزهري</div>
             </div>
             <div class="quiz-info" id="quiz-info">
                 <div class="user-profile" id="user-profile">
                     <div class="user-avatar"><i class="fas fa-user"></i></div>
-                    
+
                     <div class="user-menu">
                         <div class="user-menu-item" id="login-btn">
                             <i class="fas fa-sign-in-alt"></i>
@@ -1697,17 +1542,17 @@
             <div class="year-card" data-year="first">
                 <i class="fas fa-award"></i>
                 <h3>الصف الأول الثانوي</h3>
-                <p>أسئلة خاصة بالصف الأول الثانوي الأزهري</p>
+                <p>إختبارات خاصة بالصف الأول الثانوي الأزهري</p>
             </div>
             <div class="year-card" data-year="second">
                 <i class="fas fa-medal"></i>
                 <h3>الصف الثاني الثانوي</h3>
-                <p>أسئلة خاصة بالصف الثاني الثانوي الأزهري</p>
+                <p>إختبارات خاصة بالصف الثاني الثانوي الأزهري</p>
             </div>
             <div class="year-card" data-year="third">
                 <i class="fas fa-trophy"></i>
                 <h3>الصف الثالث الثانوي</h3>
-                <p>أسئلة خاصة بالصف الثالث الثانوي الأزهري</p>
+                <p>إختبارات خاصة بالصف الثالث الثانوي الأزهري</p>
             </div>
         </div>
         
@@ -1715,12 +1560,12 @@
             <div class="section-card" data-section="scientific">
                 <i class="fas fa-atom"></i>
                 <h3>القسم العلمي</h3>
-                <p>أسئلة خاصة بالقسم العلمي</p>
+                <p>إختبارات خاصة بالقسم العلمي</p>
             </div>
             <div class="section-card" data-section="literary">
                 <i class="fas fa-book-open"></i>
                 <h3>القسم الأدبي</h3>
-                <p>أسئلة خاصة بالقسم الأدبي</p>
+                <p>إختبارات خاصة بالقسم الأدبي</p>
             </div>
         </div>
         
@@ -1731,11 +1576,11 @@
         <div class="quiz-container" id="quiz-container" style="display: none;">
             <div class="loading-overlay" id="quiz-loading">
                 <div class="spinner"></div>
-                <div class="loading-text">جاري تحميل الأسئلة...</div>
+                <div class="loading-text">جاري تحميل الإختبارات...</div>
             </div>
             
             <div class="quiz-header">
-                <h2 id="quiz-title">اختبار إختبارات سلاح الازهري</h2>
+                <h2 id="quiz-title">اختبار إختبارات سلاح الأزهري</h2>
                 <div class="timer" id="timer">
                     <i class="fas fa-clock"></i>
                     <span>الوقت المتبقي: 10:00</span>
@@ -1746,14 +1591,14 @@
             </div>
             
             <div class="category-filter" id="category-filter" style="display: none;">
-                <label for="category-select">تصفية الأسئلة حسب التصنيف:</label>
+                <label for="category-select">تصفية الإختبارات حسب التصنيف:</label>
                 <select id="category-select" class="form-control">
                     <option value="all">جميع التصنيفات</option>
                 </select>
             </div>
             
             <div id="question-container">
-                <!-- الأسئلة ستظهر هنا ديناميكيًا -->
+                <!-- الإختبارات ستظهر هنا ديناميكيًا -->
             </div>
             
             <div class="navigation">
@@ -1810,7 +1655,7 @@
         </div>
         
         <div class="admin-tabs">
-            <div class="admin-tab active" data-tab="questions">إدارة الأسئلة</div>
+            <div class="admin-tab active" data-tab="questions">إدارة الإختبارات</div>
             <div class="admin-tab" data-tab="settings">الإعدادات</div>
             <div class="admin-tab" data-tab="stats">الإحصائيات</div>
             <div class="admin-tab" data-tab="users">المستخدمين</div>
@@ -1902,7 +1747,7 @@
             </div>
             
             <div class="questions-list" id="questions-list">
-                <h3><i class="fas fa-list"></i> الأسئلة المضافة</h3>
+                <h3><i class="fas fa-list"></i> الإختبارات المضافة</h3>
                 <div class="admin-filters">
                     <select id="admin-year-select" class="form-control">
                         <option value="all">جميع الصفوف</option>
@@ -1933,7 +1778,7 @@
                         <option value="hard">صعب</option>
                     </select>
                 </div>
-                <!-- قائمة الأسئلة ستظهر هنا -->
+                <!-- قائمة الإختبارات ستظهر هنا -->
             </div>
         </div>
         
@@ -1989,7 +1834,7 @@
             <div class="admin-stats">
                 <div class="admin-stat-card">
                     <div class="admin-stat-value" id="total-questions">0</div>
-                    <div class="admin-stat-label">إجمالي الأسئلة</div>
+                    <div class="admin-stat-label">إجمالي الإختبارات</div>
                 </div>
                 <div class="admin-stat-card">
                     <div class="admin-stat-value" id="mcq-count">0</div>
@@ -2202,19 +2047,6 @@
         </div>
     </div>
     
-    <!-- نافذة استعادة كلمة المرور -->
-    <div class="reset-modal" id="reset-modal">
-        <div class="reset-box">
-            <h3><i class="fas fa-key"></i> استعادة كلمة المرور</h3>
-            <input type="email" class="form-control" id="reset-email" placeholder="البريد الإلكتروني المسجل">
-            <button class="reset-btn" id="reset-submit">إرسال رابط الاستعادة</button>
-            <p class="reset-error" id="reset-error"></p>
-            <div class="reset-links">
-                <a href="#" id="show-login-from-reset">العودة إلى تسجيل الدخول</a>
-            </div>
-        </div>
-    </div>
-    
     <!-- طبقة التعتيم -->
     <div class="overlay" id="overlay"></div>
     
@@ -2247,7 +2079,7 @@
         let questions = [];
         let userAnswers = [];
         let clickCount = 0;
-        let adminPassword = localStorage.getItem('adminPassword') || "admin123"; // كلمة المرور الإدارية
+        let adminPassword = localStorage.getItem('adminPassword') || "gohary01010081147mo"; // كلمة المرور الإدارية
         let categories = new Set();
         let quizStartTime;
         let timerInterval;
@@ -2263,7 +2095,6 @@
         
         // عناصر DOM
         const elements = {
-            splashScreen: document.getElementById('splash-screen'),
             quizContainer: document.getElementById('quiz-container'),
             questionContainer: document.getElementById('question-container'),
             resultsContainer: document.getElementById('results-container'),
@@ -2367,11 +2198,6 @@
             emailRegisterFields: document.getElementById('email-register-fields'),
             phoneRegisterFields: document.getElementById('phone-register-fields'),
             rememberMe: document.getElementById('remember-me'),
-            resetModal: document.getElementById('reset-modal'),
-            resetEmail: document.getElementById('reset-email'),
-            resetSubmit: document.getElementById('reset-submit'),
-            resetError: document.getElementById('reset-error'),
-            showLoginFromReset: document.getElementById('show-login-from-reset'),
             
             // عناصر لوحة التحكم
             questionTypeSelect: document.getElementById('question-type'),
@@ -2413,14 +2239,6 @@
         
         // تهيئة التطبيق
         function initApp() {
-            // إخفاء شاشة البداية بعد 3 ثواني
-            setTimeout(() => {
-                elements.splashScreen.style.opacity = '0';
-                setTimeout(() => {
-                    elements.splashScreen.style.display = 'none';
-                }, 500);
-            }, 3000);
-            
             setupEventListeners();
             loadInitialSubjects();
             checkExamStatus();
@@ -2500,7 +2318,7 @@
                     
                     // تحديث عنوان الاختبار
                     const yearText = getYearText(selectedYear);
-                    elements.quizTitle.textContent = `اختبار إختبارات سلاح الازهري - ${yearText}`;
+                    elements.quizTitle.textContent = `اختبار إختبارات سلاح الأزهري - ${yearText}`;
                     
                     saveCurrentState();
                 });
@@ -2547,7 +2365,7 @@
                 saveCurrentState();
             });
             
-            // تصفية الأسئلة حسب التصنيف
+            // تصفية الإختبارات حسب التصنيف
             elements.categorySelect.addEventListener('change', function() {
                 filterQuestionsByCategory(this.value);
             });
@@ -2598,7 +2416,7 @@
                 }
             });
             
-            // تصفية الأسئلة في لوحة التحكم
+            // تصفية الإختبارات في لوحة التحكم
             elements.adminCategorySelect.addEventListener('change', loadAdminQuestions);
             elements.adminTypeSelect.addEventListener('change', loadAdminQuestions);
             elements.adminYearSelect.addEventListener('change', loadAdminQuestions);
@@ -2704,7 +2522,7 @@
             // نسيت كلمة المرور
             elements.forgotPassword.addEventListener('click', function(e) {
                 e.preventDefault();
-                showResetModal();
+                alert('سيتم إرسال رابط إعادة تعيين كلمة المرور إلى بريدك الإلكتروني');
             });
             
             // تصفية المستخدمين
@@ -2733,23 +2551,6 @@
                 } else {
                     elements.emailRegisterFields.style.display = 'block';
                     elements.phoneRegisterFields.style.display = 'none';
-                }
-            });
-            
-            // إرسال رابط استعادة كلمة المرور
-            elements.resetSubmit.addEventListener('click', resetPassword);
-            
-            // العودة إلى تسجيل الدخول من نافذة الاستعادة
-            elements.showLoginFromReset.addEventListener('click', function(e) {
-                e.preventDefault();
-                closeResetModal();
-                showLoginModal();
-            });
-            
-            // إغلاق نافذة استعادة كلمة المرور
-            elements.resetModal.addEventListener('click', function(e) {
-                if (e.target === this) {
-                    closeResetModal();
                 }
             });
         }
@@ -2816,7 +2617,7 @@
                             // تحديث عنوان الاختبار
                             elements.quizTitle.textContent += ` - ${selectedSubject}`;
                             
-                            // تحميل الأسئلة
+                            // تحميل الإختبارات
                             setTimeout(() => {
                                 elements.subjectSelectionContainer.style.display = 'none';
                                 elements.quizContainer.style.display = 'block';
@@ -2834,7 +2635,7 @@
                     elements.sectionSelectionContainer.style.display = 'none';
                     elements.subjectSelectionContainer.style.display = 'grid';
                 } else {
-                    // إذا لم تكن هناك مواد، انتقل مباشرة إلى الأسئلة
+                    // إذا لم تكن هناك مواد، انتقل مباشرة إلى الإختبارات
                     elements.sectionSelectionContainer.style.display = 'none';
                     elements.quizContainer.style.display = 'block';
                     loadQuestions();
@@ -2890,11 +2691,11 @@
                 // إضافة مستمعين لأزرار الحذف
                 document.querySelectorAll('.delete-subject-btn').forEach(btn => {
                     btn.addEventListener('click', function() {
-                        if (confirm('هل أنت متأكد من حذف هذه المادة؟ سيتم حذف جميع الأسئلة المرتبطة بها أيضًا.')) {
+                        if (confirm('هل أنت متأكد من حذف هذه المادة؟ سيتم حذف جميع الإختبارات المرتبطة بها أيضًا.')) {
                             const subjectRef = database.ref(`subjects/${btn.dataset.id}`);
                             subjectRef.remove()
                                 .then(() => {
-                                    // حذف الأسئلة المرتبطة بهذه المادة
+                                    // حذف الإختبارات المرتبطة بهذه المادة
                                     deleteQuestionsBySubject(btn.dataset.id);
                                 })
                                 .catch(error => {
@@ -2909,7 +2710,7 @@
             });
         }
         
-        // حذف الأسئلة المرتبطة بمادة معينة
+        // حذف الإختبارات المرتبطة بمادة معينة
         function deleteQuestionsBySubject(subjectName) {
             const questionsRef = database.ref('questions');
             questionsRef.once('value', (snapshot) => {
@@ -2922,7 +2723,7 @@
             });
         }
         
-        // تحميل الأسئلة من Firebase
+        // تحميل الإختبارات من Firebase
         function loadQuestions() {
             elements.quizLoading.style.display = 'flex';
             elements.questionContainer.innerHTML = '';
@@ -2938,7 +2739,7 @@
                     const question = childSnapshot.val();
                     question.id = childSnapshot.key;
                     
-                    // تصفية الأسئلة حسب الصف والقسم والمادة المحددة
+                    // تصفية الإختبارات حسب الصف والقسم والمادة المحددة
                     if (question.year === selectedYear && 
                         question.section === selectedSection && 
                         (!selectedSubject || question.subject === selectedSubject)) {
@@ -2949,7 +2750,7 @@
                             categories.add(question.category);
                         }
                         
-                        // عد أنواع الأسئلة
+                        // عد أنواع الإختبارات
                         if (question.type === 'mcq') {
                             mcqCount++;
                         } else {
@@ -2966,7 +2767,7 @@
                 // تحديث قوائم التصنيفات
                 updateCategoryFilters();
                 
-                // إذا كان هناك أسئلة، ابدأ الاختبار
+                // إذا كان هناك إختبارات، ابدأ الاختبار
                 if (questions.length > 0) {
                     startQuiz();
                 } else {
@@ -2977,7 +2778,7 @@
             });
         }
         
-        // تصفية الأسئلة حسب التصنيف
+        // تصفية الإختبارات حسب التصنيف
         function filterQuestionsByCategory(selectedCategory) {
             if (selectedCategory === 'all') {
                 loadQuestions();
@@ -3015,11 +2816,11 @@
             });
         }
         
-        // عرض رسالة عدم وجود أسئلة
+        // عرض رسالة عدم وجود إختبارات
         function showNoQuestionsMessage() {
             elements.questionContainer.innerHTML = `
                 <div class="no-questions">
-                    <i class="fas fa-info-circle"></i> لا توجد أسئلة متاحة حالياً للصف والقسم المحدد. الرجاء المحاولة لاحقاً.
+                    <i class="fas fa-info-circle"></i> لا توجد إختبارات متاحة حالياً للصف والقسم المحدد. الرجاء المحاولة لاحقاً.
                 </div>
             `;
             elements.nextBtn.style.display = 'none';
@@ -3469,9 +3270,9 @@
             });
         }
         
-        // تحميل الأسئلة للوحة التحكم مع التصفية
+        // تحميل الإختبارات للوحة التحكم مع التصفية
         function loadAdminQuestions() {
-            elements.questionsList.innerHTML = '<h3><i class="fas fa-list"></i> الأسئلة المضافة</h3>';
+            elements.questionsList.innerHTML = '<h3><i class="fas fa-list"></i> الإختبارات المضافة</h3>';
             
             const selectedCategory = elements.adminCategorySelect.value;
             const selectedType = elements.adminTypeSelect.value;
@@ -3485,7 +3286,7 @@
                 if (!snapshot.exists()) {
                     elements.questionsList.innerHTML += `
                         <div class="no-questions">
-                            <i class="fas fa-info-circle"></i> لا توجد أسئلة مضافة حتى الآن.
+                            <i class="fas fa-info-circle"></i> لا توجد إختبارات مضافة حتى الآن.
                         </div>
                     `;
                     return;
@@ -3550,7 +3351,7 @@
                             const questionRef = database.ref(`questions/${btn.dataset.id}`);
                             questionRef.remove()
                                 .then(() => {
-                                    // إعادة تحميل الأسئلة بعد الحذف
+                                    // إعادة تحميل الإختبارات بعد الحذف
                                     loadAdminQuestions();
                                 })
                                 .catch(error => {
@@ -3733,12 +3534,12 @@
         
         // تحديث الإحصائيات
         function updateStats() {
-            // عدد الأسئلة
+            // عدد الإختبارات
             const questionsRef = database.ref('questions');
             questionsRef.once('value', (snapshot) => {
                 elements.totalQuestionsDisplay.textContent = snapshot.size;
                 
-                // عد أنواع الأسئلة
+                // عد أنواع الإختبارات
                 let mcqCount = 0;
                 let tfCount = 0;
                 
@@ -3982,21 +3783,6 @@
             elements.registerPhonePassword.value = '';
             elements.registerPhoneConfirmPassword.value = '';
             elements.registerError.style.display = 'none';
-        }
-        
-        // عرض نافذة استعادة كلمة المرور
-        function showResetModal() {
-            elements.resetModal.style.display = 'flex';
-            elements.resetEmail.focus();
-            elements.resetError.style.display = 'none';
-            elements.loginModal.style.display = 'none';
-        }
-        
-        // إغلاق نافذة استعادة كلمة المرور
-        function closeResetModal() {
-            elements.resetModal.style.display = 'none';
-            elements.resetEmail.value = '';
-            elements.resetError.style.display = 'none';
         }
         
         // تسجيل الدخول
